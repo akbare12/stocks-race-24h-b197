@@ -11,4 +11,6 @@ take-profit, stop-loss, maximum-hold and cooldown rules, and a tiny SPYX
 pacer flips on a fixed cadence until the filled-trade target is reached.
 A separate cash reserve is kept aside from the sleeve and scalp sizing,
 buys are capped by the remaining weight room, and every leg exits with
-its full held quantity.
+its full held quantity. Orders carry explicit client ids keyed by leg
+and bar, fills are matched by those ids, and rejected orders are retried
+on the next bar while their leg condition still holds.

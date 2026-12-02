@@ -7,6 +7,8 @@ const EXIT_BAR = 1308;
 const BUY_BPS = 60;
 const SELL_BPS = 120;
 const RESERVE_DOLLARS = 42n;
+const SLEEVE_QQQX_DOLLARS = 331n;
+const SLEEVE_SPYX_DOLLARS = 332n;
 const SCALP_DOLLARS = 54n;
 const PACER_DOLLARS = 6n;
 const MOMENTUM_BARS = 15;
@@ -172,8 +174,8 @@ await runBars({
     }
 
     if (bar >= SLEEVE_BAR) {
-      placeBuy('sleeveQ', 'QQQX', 331n, true);
-      placeBuy('sleeveS', 'SPYX', 332n, true);
+      placeBuy('sleeveQ', 'QQQX', SLEEVE_QQQX_DOLLARS, true);
+      placeBuy('sleeveS', 'SPYX', SLEEVE_SPYX_DOLLARS, true);
     }
 
     const scalp = legs.scalp!;
